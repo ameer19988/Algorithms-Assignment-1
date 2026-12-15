@@ -17,7 +17,8 @@ std::size_t optimalCountExhaustive(
 
     std::size_t minClassroomsExhaustive(
     const std::vector<Course>& courses);
-std::vector<Course> selectCourses(
+
+    std::vector<Course> selectCourses(
     const std::vector<Course>& sortedCourses
 );
 
