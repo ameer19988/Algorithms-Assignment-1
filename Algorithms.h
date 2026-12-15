@@ -6,4 +6,16 @@
 
 void mergeSort(std::vector<Course>& courses);
 
+std::vector<Course> selectCourses(
+    const std::vector<Course>& sortedCourses
+);
+
+std::vector<std::vector<Course>> allocateClassrooms(
+    const std::vector<Course>& courses
+);
+
+std::vector<Course> selectCoursesDP(
+    const std::vector<Course>& sortedCourses
+);
+
 #endif
